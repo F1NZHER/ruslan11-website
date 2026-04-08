@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="apple-touch-icon" href="images/logo.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Дорожное строительство - полный комплекс услуг по строительству и ремонту дорог. Собственный парк техники. ИНН 3801118842">
+    <meta name="keywords" content="дорожное строительство, асфальтирование, ремонт дорог, строительная техника">
+    <title>Руслан-11 | Строительство и ремонт дорог</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://www.google.com/recaptcha/api.js?render=6Le7i50sAAAAAMWBEiZCwQehfOVclqs9Q0LPD1q7"></script>
+</head>
+  
+// Глобальная функция для callback reCAPTCHA
+window.onRecaptchaSuccess = function(token) {
+    // Токен будет добавлен к форме при отправке
+    console.log('reCAPTCHA verified, token:', token);
+};
+</script>
+<script src="js/main.js"></script>
+<script src="js/form-handler.js"></script>
+<body>
+    <!-- Шапка сайта -->
+<header class="header">
+    <div class="container">
+        <nav class="navbar">
+            <div class="logo">
+                <a href="#home">
+                    <img src="images/logo.png" alt="Руслан-11" class="logo-img">
+                    <span class="gold">Руслан-11</span>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Главная</a></li>
+                <li><a href="#objects" class="nav-link">Объекты</a></li>
+                <li><a href="#equipment" class="nav-link">Техника</a></li>
+                <li><a href="#services" class="nav-link">Услуги</a></li>
+                <li><a href="#about" class="nav-link">О компании</a></li>
+                <li><a href="#contacts" class="nav-link">Контакты</a></li>
+            </ul>
+            <div class="header-contacts">
+                <a href="tel:+78001234567" class="phone">8 (3955) 52-08-98</a>
+                <button class="btn-callback">Заказать звонок</button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </div>
+</header>
+    
+   <!-- Главный экран -->
+<section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                Профессиональное <span class="gold">дорожное строительство</span>
+            </h1>
+            <p class="hero-subtitle">
+                Полный комплекс работ по строительству, реконструкции и ремонту дорог
+            </p>
+            <div class="hero-buttons"> 
+                <a href="#objects" class="btn btn-outline">Наши объекты</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">13+</span>
+                    <span class="stat-label">Лет опыта</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Реализованных объектов</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">30+</span>
+                    <span class="stat-label">Единиц техники</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Объекты -->
+<section id="objects" class="objects">
+    <div class="container">
+        <h2 class="section-title">Наши объекты</h2>
+        <div class="objects-grid">
+            <div class="object-card">
+                <div class="object-image">
+                    <img src="images/object1.jpg" alt="Ремонт дороги Нижнеудинск-Порог">
+                    <div class="object-overlay">
+                        <span class="object-year">2023</span>
+                    </div>
+                </div>
+                <div class="object-info">
+                    <h3>Выполнение работ по ремонту автомобильной дороги Нижнеудинск-Порог на участке км 2+605 - км 15+108 в Нижнеудинском районе Иркутской области</h3>
+                    <div class="object-details">
+                        <span>Источник: https://irkobl.ru/news/3189068/</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="object-card">
+                <div class="object-image">
+                    <img src="images/object2.jpg" alt="Ремонт дороги по ул. Зои Космодемьянской в г. Ангарск">
+                    <div class="object-overlay">
+                        <span class="object-year">2022</span>
+                    </div>
+                </div>
+                <div class="object-info">
+                    <h3>Выполнение работ по ремонту автомобильной дороги по ул. Зои Космодемьянской на участке от ул. Пушкина до ул. Октябрьская</h3>
+                    <div class="object-details">
+                        <span>Источник: Яндекс карты 360.</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="object-card">
+                <div class="object-image">
+                    <img src="images/object3.jpg" alt="Строительство мостового перехода">
+                    <div class="object-overlay">
+                        <span class="object-year">2023</span>
+                    </div>
+                </div>
+                <div class="object-info">
+                    <h3>Ремонт автомобильной дороги Подъезд р.п. Шумский в Нижнеудинском районе Иркутской области</h3>
+                    <div class="object-details">
+                        <span>Источник: https://www.irk.kp.ru/online/news/5547447/</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Техника -->
+<section id="equipment" class="equipment">
+    <div class="container">
+        <h2 class="section-title">Парк техники</h2>
+        <div class="equipment-grid">
+            <div class="equipment-card">
+                <div class="equipment-icon">🚜</div>
+                <h3>Асфальтоукладчики</h3>
+                <p>Современные асфальтоукладчики Vögele и Dynapac для качественной укладки асфальтобетонных смесей</p>
+                <span class="equipment-count">4 единицы</span>
+            </div>
+            
+            <div class="equipment-card">
+                <div class="equipment-icon">🏗️</div>
+                <h3>Катки дорожные</h3>
+                <p>Вибрационные и статические катки Hamm, Dynapac для эффективного уплотнения всех типов покрытий</p>
+                <span class="equipment-count">8 единиц</span>
+            </div>
+            
+            <div class="equipment-card">
+                <div class="equipment-icon">🚛</div>
+                <h3>Самосвалы</h3>
+                <p>Большой парк самосвалов КАМАЗ и Scania для оперативной доставки материалов</p>
+                <span class="equipment-count">12 единиц</span>
+            </div>
+            
+            <div class="equipment-card">
+                <div class="equipment-icon">🏭</div>
+                <h3>Экскаваторы</h3>
+                <p>Гусеничные и колесные экскаваторы Hitachi, Komatsu для земляных работ</p>
+                <span class="equipment-count">6 единиц</span>
+            </div>
+        </div>
+    </div>
+</section>
+  <!-- Услуги -->
+<section id="services" class="services">
+    <div class="container">
+        <h2 class="section-title">Наши услуги</h2>
+        <p class="services-description">
+            Мы предоставляем полный комплекс услуг по строительству и ремонту автомобильных дорог. 
+            Работаем с объектами любой сложности, соблюдая все технологические нормы и требования СНиП.
+        </p>
+        
+        <div class="services-grid">
+            <!-- Услуга 1: Строительство дорог -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M3 15L5 9L9 7L15 9L19 11L21 15L17 17L12 15L7 17L3 15Z" stroke="#D4AF37" stroke-width="1.5" fill="none"/>
+                        <path d="M5 9L3 15L7 17L12 15L17 17L21 15L19 11L15 9L9 7L5 9Z" stroke="#D4AF37" stroke-width="1.5" fill="none"/>
+                        <circle cx="12" cy="12" r="2" fill="#D4AF37"/>
+                    </svg>
+                </div>
+                <h3>Строительство дорог</h3>
+                <p>Полный цикл строительства автомобильных дорог любой категории: от подготовки основания до укладки верхнего слоя покрытия</p>
+                <ul class="service-features">
+                    <li>✓ Устройство земляного полотна</li>
+                    <li>✓ Укладка асфальтобетонного покрытия</li>
+                    <li>✓ Монолитные и сборные конструкции</li>
+                    <li>✓ Обустройство обочин и съездов</li>
+                </ul>
+                <a href="#contacts" class="service-link">Узнать стоимость →</a>
+            </div>
+            
+            <!-- Услуга 2: Ремонт дорог -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 8L8 4L16 4L20 8L16 12L8 12L4 8Z" stroke="#D4AF37" stroke-width="1.5" fill="none"/>
+                        <path d="M12 12V18" stroke="#D4AF37" stroke-width="1.5"/>
+                        <path d="M8 18H16" stroke="#D4AF37" stroke-width="1.5"/>
+                        <circle cx="12" cy="8" r="1.5" fill="#D4AF37"/>
+                    </svg>
+                </div>
+                <h3>Ремонт дорог</h3>
+                <p>Качественный ремонт дорожного покрытия с использованием современных материалов и технологий</p>
+                <ul class="service-features">
+                    <li>✓ Ямочный ремонт</li>
+                    <li>✓ Капитальный ремонт покрытия</li>
+                    <li>✓ Фрезерование старого асфальта</li>
+                    <li>✓ Усиление дорожной одежды</li>
+                </ul>
+                <a href="#contacts" class="service-link">Узнать стоимость →</a>
+            </div>
+            
+            <!-- Услуга 3: Асфальтирование территорий -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="3" y="8" width="18" height="12" rx="1" stroke="#D4AF37" stroke-width="1.5" fill="none"/>
+                        <path d="M7 8V6" stroke="#D4AF37" stroke-width="1.5"/>
+                        <path d="M17 8V6" stroke="#D4AF37" stroke-width="1.5"/>
+                        <path d="M3 12H21" stroke="#D4AF37" stroke-width="1.5" stroke-dasharray="3 3"/>
+                        <circle cx="7" cy="15" r="1" fill="#D4AF37"/>
+                        <circle cx="17" cy="15" r="1" fill="#D4AF37"/>
+                    </svg>
+                </div>
+                <h3>Благоустройство территорий</h3>
+                <p>Благоустройство и асфальтирование придомовых территорий, парковок, промышленных площадок</p>
+                <ul class="service-features">
+                    <li>✓ Асфальтирование дворов</li>
+                    <li>✓ Парковочные карманы</li>
+                    <li>✓ Промышленные площадки</li>
+                    <li>✓ Пешеходные зоны и тротуары</li>
+                </ul>
+                <a href="#contacts" class="service-link">Узнать стоимость →</a>
+            </div>
+            
+            <!-- Услуга 4: Устройство оснований -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 16L6 12L10 10L14 12L18 14L20 16L18 18L14 16L10 18L6 16L4 16Z" stroke="#D4AF37" stroke-width="1.5" fill="none"/>
+                        <path d="M12 10V14" stroke="#D4AF37" stroke-width="1.5"/>
+                        <circle cx="12" cy="8" r="1.5" fill="#D4AF37"/>
+                    </svg>
+                </div>
+                <h3>Устройство оснований</h3>
+                <p>Подготовка надежных оснований под дорожное покрытие любой сложности</p>
+                <ul class="service-features">
+                    <li>✓ Песчаные и гравийные основания</li>
+                    <li>✓ Щебеночные основания</li>
+                    <li>✓ Цементобетонные основания</li>
+                    <li>✓ Геотекстиль и армирование</li>
+                </ul>
+                <a href="#contacts" class="service-link">Узнать стоимость →</a>
+            </div>
+            
+            <!-- Услуга 5: Дорожная разметка -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 12H20" stroke="#D4AF37" stroke-width="1.5" stroke-dasharray="4 4"/>
+                        <path d="M4 8H20" stroke="#D4AF37" stroke-width="1.5"/>
+                        <path d="M4 16H20" stroke="#D4AF37" stroke-width="1.5"/>
+                        <path d="M8 6L8 18" stroke="#D4AF37" stroke-width="1.5"/>
+                        <path d="M16 6L16 18" stroke="#D4AF37" stroke-width="1.5"/>
+                    </svg>
+                </div>
+                <h3>Дорожная разметка</h3>
+                <p>Нанесение горизонтальной дорожной разметки термопластиком и холодными материалами</p>
+                <ul class="service-features">
+                    <li>✓ Термопластичная разметка</li>
+                    <li>✓ Холодный пластик</li>
+                    <li>✓ Световозвращающие элементы</li>
+                    <li>✓ Временная разметка</li>
+                </ul>
+                <a href="#contacts" class="service-link">Узнать стоимость →</a>
+            </div>
+            
+            <!-- Услуга 6: Благоустройство -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 3L14 8H19L15 11L17 16L12 13L7 16L9 11L5 8H10L12 3Z" stroke="#D4AF37" stroke-width="1.5" fill="none"/>
+                        <circle cx="12" cy="13" r="1" fill="#D4AF37"/>
+                    </svg>
+                </div>
+                <h3>Комплексное благоустройство</h3>
+                <p>Полный комплекс работ по благоустройству территорий любой сложности</p>
+                <ul class="service-features">
+                    <li>✓ Установка бордюров</li>
+                    <li>✓ Обустройство тротуаров</li>
+                    <li>✓ Дренажные системы</li>
+                    <li>✓ Озеленение территорий</li>
+                </ul>
+                <a href="#contacts" class="service-link">Узнать стоимость →</a>
+            </div>
+        </div>
+        
+        <!-- Дополнительный блок с преимуществами -->
+        <div class="services-extra">
+            <div class="extra-item">
+                <div class="extra-number">01</div>
+                <div class="extra-text">
+                    <h4>Индивидуальный подход</h4>
+                    <p>Разрабатываем оптимальные решения под каждый объект с учетом всех требований заказчика</p>
+                </div>
+            </div>
+            <div class="extra-item">
+                <div class="extra-number">02</div>
+                <div class="extra-text">
+                    <h4>Собственная техника</h4>
+                    <p>Более 30 единиц современной техники обеспечивают оперативность и качество работ</p>
+                </div>
+            </div>
+            <div class="extra-item">
+                <div class="extra-number">03</div>
+                <div class="extra-text">
+                    <h4>Гарантия качества</h4>
+                    <p>Предоставляем гарантию на все виды работ до 5 лет</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- О компании -->
+<section id="about" class="about">
+    <div class="container">
+        <h2 class="section-title">О компании</h2>
+        <div class="about-wrapper">
+            <!-- Левая колонка: текст о компании -->
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-lead">
+                        <span class="gold">ООО "Руслан-11"</span> — надежный партнер в сфере дорожного строительства с 2012 года.
+                    </p>
+                    <p>
+                        Компания основана 12 апреля 2012 года. За время работы зарекомендовала себя как ответственный подрядчик, 
+                        выполняющий полный комплекс услуг по строительству, реконструкции и ремонту автомобильных дорог. 
+                        Основной вид деятельности — строительство автомобильных дорог и автомагистралей (код ОКВЭД 42.11).
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Правая колонка: реквизиты -->
+            <div class="company-details">
+                <h3>Реквизиты компании</h3>
+                <div class="details-grid">
+                    <div class="detail-item">
+                        <span class="detail-label">ИНН:</span>
+                        <span class="detail-value gold">3801118842</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">КПП:</span>
+                        <span class="detail-value">380101001</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">ОГРН:</span>
+                        <span class="detail-value">1123801001587</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Дата регистрации:</span>
+                        <span class="detail-value">12 апреля 2012 г.</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Юридический адрес:</span>
+                        <span class="detail-value">665813, Иркутская область, г. Ангарск, кв-л 89, д. 24, пом. 41</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Уставный капитал:</span>
+                        <span class="detail-value">10 000 руб.</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Руководитель:</span>
+                        <span class="detail-value">Авакян Жирайр Мамиконович</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Налоговый орган:</span>
+                        <span class="detail-value">МРИ ФНС №21 по Иркутской области</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Контакты -->
+<section id="contacts" class="contacts">
+    <div class="container">
+        <h2 class="section-title">Контакты</h2>
+        
+        <div class="contacts-wrapper">
+            <div class="contacts-info">
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <div class="contact-details">
+                        <h3>Телефон</h3>
+                        <a href="tel:+73955520898" class="contact-link">8 (3955) 52-08-98</a>
+                        <a href="tel:+79086480853" class="contact-link">8 (908) 648-08-53</a>
+                        <p class="contact-note">Ежедневно с 9:00 до 18:00</p>
+                    </div>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">✉️</div>
+                    <div class="contact-details">
+                        <h3>Email</h3>
+                        <a href="mailto:info@dorstroy.ru" class="contact-link">ruslan11-anm@mail.ru</a>
+                        <p class="contact-note">Отправляйте заявки и вопросы</p>
+                    </div>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <div class="contact-details">
+                        <h3>Адрес офиса</h3>
+                        <p class="contact-address">665813, Иркутская область, город Ангарск, кв-л 89, д. 24, пом.41 </p>
+                        <p class="contact-note">Пн-Пт: 9:00 - 18:00</p>
+                    </div>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">📠</div>
+                    <div class="contact-details">
+                        <h3>Реквизиты</h3>
+                        <p>ИНН: 3801118842</p>
+                        <p>ОГРН: 1123801001587</p>
+                        <button class="btn-details" onclick="copyRequisites()">Скопировать реквизиты</button>
+                    </div>
+                </div>
+            </div>
+                <div class="contact-form-wrapper">
+                    <h3>Отправить заявку</h3>
+                    <p class="form-description">Оставьте заявку, и мы свяжемся с вами в ближайшее время</p>
+                    
+                    <form id="contactForm" class="contact-form" novalidate>
+                        <!-- CSRF токен -->
+                        <input type="hidden" name="csrf_token" value="">
+
+                        <!-- Honeypot-ловушка для ботов -->
+                        <div style="position: absolute; left: -9999px;" aria-hidden="true">
+                            <input type="text" name="website_url" tabindex="-1" autocomplete="off">
+                        </div>
+                        
+                        <!-- reCAPTCHA v3 -->
+                        <div class="g-recaptcha" data-sitekey="6Le7i50sAAAAAMWBEiZCwQehfOVclqs9Q0LPD1q7" data-size="invisible" data-action="submit_form"></div>
+                        
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Ваше имя" required minlength="2" maxlength="50" pattern="^[\p{L}\s'-]+$" autocomplete="name">
+                            <span class="error-message">Введите имя (2-50 символов, только буквы)</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required pattern="^\+7 \(\d{3}\) \d{3}-\d{2}-\d{2}$" autocomplete="tel">
+                            <span class="error-message">Введите номер в формате +7 (___) ___-__-__</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Email" pattern="^[^\s@]+@[^\s@]+\.[^\s@]+$" autocomplete="email">
+                            <span class="error-message">Введите корректный email</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <select id="service" name="service" required>
+                                <option value="">Выберите услугу</option>
+                                <option value="Строительство дорог">Строительство дорог</option>
+                                <option value="Ремонт дорог">Ремонт дорог</option>
+                                <option value="Асфальтирование территорий">Асфальтирование территорий</option>
+                                <option value="Устройство оснований">Устройство оснований</option>
+                                <option value="Дорожная разметка">Дорожная разметка</option>
+                                <option value="Благоустройство">Благоустройство</option>
+                            </select>
+                            <span class="error-message">Выберите услугу из списка</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="4" placeholder="Сообщение" maxlength="1000"></textarea>
+                            <span class="form-hint">Максимум 1000 символов</span>
+                        </div>
+                        
+                        <!-- Согласие на обработку данных (ОБЯЗАТЕЛЬНО: без атрибута checked!) -->
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="privacy" required>
+                                <span>Я соглашаюсь с <a href="privacy-policy.html" target="_blank">политикой конфиденциальности</a> и даю согласие на обработку персональных данных</span>
+                            </label>
+                            <span class="error-message">Необходимо согласие на обработку данных</span>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">Отправить заявку</button>
+                        <p class="form-note"><small>🔒 Ваши данные защищены. Мы не передаём информацию третьим лицам.</small></p>
+                    </form>
+                </div>
+            </div>
+<div class="map-wrapper">
+    <h3 class="map-title">Мы на карте</h3>
+    <div class="map">
+        <iframe 
+            src="https://yandex.ru/map-widget/v1/?ll=103.897080%2C52.538662&z=19&pt=103.897080%2C52.538662&mode=search&text=%D0%98%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C%20%D0%B3.%20%D0%90%D0%BD%D0%B3%D0%B0%D1%80%D1%81%D0%BA%2C%2089-%D0%B9%20%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B0%D0%BB%2C%20%D0%B4.%2024"
+            width="100%" 
+            height="100%" 
+            frameborder="0"
+            style="border:0;"
+            allowfullscreen>
+        </iframe>
+    </div>
+</div>
+</section>  
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+# Разрешаем выполнение PHP в папке api/
+<FilesMatch "\.php$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>
+
+# Разрешаем прямой доступ
+<IfModule mod_rewrite.c>
+    RewriteEngine Off
+</IfModule>
+
+# Отключаем защиту для этой папки
+<IfModule mod_security.c>
+    SecFilterEngine Off
+</IfModule>
+
+# Разрешаем CORS для AJAX запросов
+Header set Access-Control-Allow-Origin "*"
+Header set Access-Control-Allow-Methods "GET, POST, OPTIONS"
+Header set Access-Control-Allow-Headers "Content-Type, X-Requested-With"
