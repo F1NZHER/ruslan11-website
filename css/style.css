@@ -1,3 +1,17 @@
+/* ============================================
+   ПЛАВНАЯ ПРОКРУТКА ДЛЯ ВСЕХ ЯКОРНЫХ ССЫЛОК
+   ============================================ */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px; /* Отступ для фиксированной шапки */
+}
+
+/* Для браузеров без поддержки scroll-behavior */
+@supports not (scroll-behavior: smooth) {
+    html {
+        scroll-behavior: auto;
+    }
+}
 /* RESET и базовые стили */
 * {
     margin: 0;
